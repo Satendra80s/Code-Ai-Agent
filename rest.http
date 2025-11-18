@@ -1,0 +1,10 @@
+GET http://localhost:3000
+
+
+####
+POST http://localhost:3000/ai/get-review
+Content-Type: application/json
+
+{
+    "code":"Make a c++ hello world program"
+}
